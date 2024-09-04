@@ -47,7 +47,7 @@ Here is an example of such a configuration file from a user, setting up build on
 ```
 #### Preview and Forwards/Backwards search
 Zed does not provide an internal PDF viewer, however external PDF viewers could in principle be set up to allow jumping to locations to and from the editor.
-See [the corresponding texlab wiki page](https://github.com/latex-lsp/texlab/wiki/Previewing) for now, and this page may receive for guidance in the future.
+See [the corresponding texlab wiki page](https://github.com/latex-lsp/texlab/wiki/Previewing) for now, and this page may receive more guidance in the future.
 
 ## Bracket Pairing
 
