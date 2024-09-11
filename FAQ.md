@@ -22,7 +22,7 @@ If using `latexmk`, the associated configuration file is a [Perl](https://www.pe
 https://github.com/tree-sitter-perl/zed-perl
 
 Then you could add the following to a Zed `settings.json` file:
-```json
+```jsonc
 {
   // ...
   "file_types": {
