@@ -53,6 +53,8 @@ Zed does not provide an internal PDF viewer, however external PDF viewers (suppo
 To set up your PDF viewer, see [the corresponding texlab wiki page](https://github.com/latex-lsp/texlab/wiki/Previewing).
 Note that Zed does not appear to support the `window/showDocument` request. However when calling `zed <file>:<line number>`, any existing workspace and buffer will be reused instead of opening a new window. So this can be used instead of `texlab inverse-search --input <file name> --line <line no>` for any inverse-search command in the texlab wiki page.
 
+### Zathura example
+
 For example if you have [zathura](https://pwmt.org/projects/zathura/) installed and on $PATH, adapting the instructions from [here](https://github.com/latex-lsp/texlab/wiki/Previewing#zathura) to use in Zed would amount to adding the following to your Zed `settings.json`:
 ```jsonc
 // ~/.config/zed/settings.json
