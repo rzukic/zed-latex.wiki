@@ -18,7 +18,7 @@ To make better use of the language intelligence, `texlab` can be configured thro
 [lsp settings](https://zed.dev/docs/configuring-languages#configuring-language-servers). Note that for a setting "texlab.x" in the texlab wiki, you would add an item "lsp.texlab.settings.texlab.x" in the Zed settings file (see below for a more explicit example).
 
 Here is an example of such a configuration file from a user, setting up build on save with [tectonic](https://tectonic-typesetting.github.io/en-US/):
-```json
+```jsonc
 // ~/.config/zed/settings.json
 {
     "lsp": {
