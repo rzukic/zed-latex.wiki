@@ -7,11 +7,9 @@ Welcome to the wiki for the LaTeX extension for Zed, the current features includ
 # texlab
 
 The language intelligence for LaTeX is all outsourced to [texlab](https://github.com/latex-lsp/texlab).
-
-## Installation
-First, `texlab` must be installed and in your PATH.
-See `texlab`s [README](https://github.com/latex-lsp/texlab).
-You can alternatively not have `texlab` on PATH by specifying the path and arguments to invoke it with the "lsp.texlab.binary.path" and "lsp.texlab.binary.arguments" Zed settings.
+As of v0.0.7 of the extension, there should not be any need for the user to install `texlab`, as it should be installed automatically.
+If `texlab` is already installed and on PATH, or its location is specified in Zed settings
+("lsp.texlab.binary.path" and "lsp.texlab.binary.arguments"), then the corresponding executable is used instead (skipping the download).
 
 ## configuring `texlab`
 
