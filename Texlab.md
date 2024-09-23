@@ -39,3 +39,8 @@ Here is an example of such a configuration file from a user, setting up build on
   }
 }
 ```
+
+## Dev notes
+
+The relevant files for language server related stuff in this repo is `src/*.rs`.
+Relevant PR have the [texlab](https://github.com/rzukic/zed-latex/issues?q=+label%3Atexlab) tag.
