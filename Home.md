@@ -1,8 +1,8 @@
 Welcome to the wiki for the LaTeX extension for Zed, the current features include:
-- syntax highlighting
-- [bracket pairing](#bracket-pairing)
-- outlines
-- language intelligence via [texlab](#texlab)
+- [Syntax highlighting](../Syntax-Highlighting)
+- [Bracket pairing](#bracket-pairing)
+- Outlines
+- Language intelligence via [texlab](#texlab)
 
 # texlab
 
