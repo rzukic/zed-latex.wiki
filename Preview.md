@@ -1,3 +1,5 @@
+**important recent issue**: https://github.com/rzukic/zed-latex/issues/33
+
 # Preview and forwards/backwards search
 
 Zed does not provide an internal PDF viewer, however external PDF viewers (supporting synctex) can be set up to allow jumping to locations to and from Zed using `texlab` (see [texlab](#texlab) to make sure that is set up).
