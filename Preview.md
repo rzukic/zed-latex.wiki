@@ -16,6 +16,7 @@ If any of the following PDF viewer executables are found on PATH, then this exte
 In addition to auto configuring forward-search, this extension will also configure inverse-search out of the box for:
 - zathura
 - sioyek
+
 The others require adjusting settings within the PDF viewer, see the [inverse search section](#inverse-search) below.
 
 ## Custom configuration
