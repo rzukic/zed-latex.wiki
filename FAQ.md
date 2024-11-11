@@ -14,14 +14,11 @@ If you have another directory containing files relating to a part of the content
 If needing a sub-project to appear in multiple other projects, which cannot just be a personal `.sty` package, the author does not have a simple solution. One could also consider using [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
 ### ... for something else:
-The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files (which could be set in a `latexmkrc` file for instance), however does not play well with the language server `texlab`.
+The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files (which could be set in a `latexmkrc` file for instance), and very recently is used by `texlab` for completions etc. In the future, this extension intends to set this environment variable when invoking `texlab` according to user settings. Follow [here](https://github.com/rzukic/zed-latex/issues/7).
 
 # My `latexmkrc` is not highlighted
 
-If using `latexmk`, the associated configuration file is a [Perl](https://www.perl.org/) script. There currently is no Perl extension for Zed that is visible from the Zed extension pane (at the time of writing), however the following can be installed as a [dev extension](https://zed.dev/docs/extensions/developing-extensions#developing-an-extension-locally):
-https://github.com/tree-sitter-perl/zed-perl
-
-Then you could add the following to a Zed `settings.json` file:
+If using `latexmk`, the associated configuration file is a [Perl](https://www.perl.org/) script. You could install the Zed extension for Perl, and then you could add the following to a Zed `settings.json` file:
 ```jsonc
 {
   // ...
