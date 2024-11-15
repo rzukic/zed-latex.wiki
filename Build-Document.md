@@ -2,6 +2,13 @@ There are currently two approaches to dealing with building your LaTeX document 
 - via `texlab`
 - via Zed tasks
 
+Reminder from the Home page:
+> Installing this Zed extension will not install any LaTeX distribution, which is necessary for building LaTeX
+> documents. These can be found here:
+> - https://tug.org/texlive/
+> - https://miktex.org/
+> - https://tug.org/mactex/
+
 
 # Build via `texlab`
 
