@@ -2,9 +2,12 @@ There are currently two approaches to dealing with building your LaTeX document 
 - via `texlab`
 - via Zed tasks
 
+
 # Build via `texlab`
 
 With `texlab`, you adjust some settings to make the language server run a build with your specified command whenever a relevant file is saved in Zed. The main benefit of this approach is that it works well with previewing and forwards+inverse search (see Preview page). This is because `texlab` is quite reliable at locating the PDF output. The downside is that due to limitations in the Zed extension API and user configs, there is no way to send the custom "build" request to `texlab` on, say, a user keybind. This means that building via `texlab` can only be done on save which is achieved by setting "lsp.texlab.settings.texlab.build.onSave" to `true`. One downside of this is that `texlab` is not always able to determine the cursor location accurately when notified about the save, to the forward-search can be inacurate (related to Zed limitation mentioned above).
+
+> In a workspace with multiple directories, adding a .texlabroot file next to the main LaTeX file will make the build command run in that same directory.
 
 ## Autoconfig (v>=0.1.0)
 
@@ -50,6 +53,14 @@ tectonic:
   }
 }
 ```
+
+## Build logs
+
+When diagnosing build errors and warnings, the diagnostics in the editor (relayed by the language server) are a convenient first help. But for certain failures where the diagnostics are not helpful, you can find the output from the build command by searching "debug: open language server logs" and choosing "texlab" in the dropdown. A current downside is that Zed does to autoscroll to the bottom with these log files, making it harder to keep track of ongoing builds.
+
+https://github.com/user-attachments/assets/2d0e1ae0-b544-46ca-a390-8cbbfde04e02
+
+Alternatively you can also view the `.log` file for the build (likely in the same directory), or `tail -f FILE.log` in the terminal.
 
 # Build via Zed tasks
 
