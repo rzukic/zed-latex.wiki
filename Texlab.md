@@ -3,7 +3,18 @@ As of v0.0.7 of the extension, there should not be any need for the user to inst
 If `texlab` is already installed and on PATH, or its location is specified in Zed settings
 ("lsp.texlab.binary.path" and "lsp.texlab.binary.arguments"), then the corresponding executable is used instead (skipping the download).
 
-## configuring `texlab`
+## Is `texlab` running?
+
+The quickest way to notice if `texlab` is running is to see if snippets and command names are being suggested:
+
+https://github.com/user-attachments/assets/f0ec8aa6-b9e8-4321-befa-3d7c10ab0bd8
+
+Other features that should also work out of the box include (which you can test):
+- go-to-definition and find-references on user defined commands (`\newcommand`)
+- rename user defined commands
+- go-to-definition on file names that are `\input`ed or `\import`ed
+
+## Configuring `texlab`
 
 To make better use of the language intelligence, `texlab` can be configured through some settings which are document [here](https://github.com/latex-lsp/texlab/wiki/Configuration). In order to configure instances of `texlab` invoked by Zed, you must add your configurations in a `settings.json` file for Zed at a project (`.zed/settings.json`), or global level (typically `.config/zed/settings.json`), see [zed setting files docs](https://zed.dev/docs/configuring-zed?highlight=settings#settings-files). In this setting file, add some
 [lsp settings](https://zed.dev/docs/configuring-languages#configuring-language-servers).
