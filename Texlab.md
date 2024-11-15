@@ -55,3 +55,5 @@ Here is an example of such a configuration file from a user, setting up build on
 
 The relevant files for language server related stuff in this repo is `src/*.rs`.
 Relevant PR have the [texlab](https://github.com/rzukic/zed-latex/issues?q=+label%3Atexlab) tag.
+
+When debugging issues related to interactions of Zed with `texlab` it is useful to specify the path and arguments in Zed settings explicitly (see top of page). Specify CLI args `-vvvv --log-file FILE` to dump maximally verbose logs into your choice of file FILE. The benefit of this is to access logs that happen earlier than when you are able to open the language server logs within Zed. Alternatively, launching the Zed with the command `RUST_LOG=lsp=trace zed --foreground` will also paste the paste the RPC messages to stdout however it is mixed with other logs from Zed and is less verbose.
