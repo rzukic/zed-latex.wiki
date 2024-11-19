@@ -14,17 +14,19 @@ If you have another directory containing files relating to a part of the content
 If needing a sub-project to appear in multiple other projects, which cannot just be a personal `.sty` package, the author does not have a simple solution. One could also consider using [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
 ### ... for something else:
-The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files (which could be set in a `latexmkrc` file for instance), and very recently is used by `texlab` for completions etc. In the future, this extension intends to set this environment variable when invoking `texlab` according to user settings. Follow [here](https://github.com/rzukic/zed-latex/issues/7).
-
-# My `latexmkrc` is not highlighted
-
-If using `latexmk`, the associated configuration file is a [Perl](https://www.perl.org/) script. You could install the Zed extension for Perl, and then you could add the following to a Zed `settings.json` file:
+The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files. TEXINPUTS could be set in a `latexmkrc` file to make `latexmk` build the document but in order for the other `texlab` features to behave better. For directories to be searched in all projects, you could set `TEXINPUTS` in the init script for your shell (e.g. .bashrc). Alternatively directories can be set in the Zed settings, at a workspace or global level, so they will be added to `TEXINPUTS`:
 ```jsonc
 {
-  // ...
-  "file_types": {
-    "Perl": ["latexmkrc"]
-  },
-  // ...
+  "lsp": {
+    "texlab": {
+      "initialization_options": {
+        // experimental: visit zed-latex wiki on github to check if setting location has moved
+        "extra_tex_inputs": [
+          "/extra/path/1/",
+          "/extra/path/2/",
+        ]
+      }
+    }
+  }
 }
 ```
