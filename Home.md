@@ -4,6 +4,7 @@ Welcome to the wiki for the LaTeX extension for Zed, the current features includ
 - [Outlines](Outlines)
 - Language intelligence via [texlab](Texlab)
 - [PDF preview](Preview)
+- ~~spell & grammar checking~~ (use ["ltex" Zed extension](https://github.com/vitallium/zed-ltex) for that)
 
 All features other than [PDF preview](Preview) should work out of the box, see each corresponding page to see how they should behave and raise an issue on the repository if not. The preview will also work out of the box under certain circumstances, see [the corresponding page](Preview) for details.
 
