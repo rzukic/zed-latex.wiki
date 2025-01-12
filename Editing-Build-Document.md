@@ -8,6 +8,8 @@ Reminder from the Home page:
 > - https://tug.org/texlive/
 > - https://miktex.org/
 > - https://tug.org/mactex/
+>
+> One could also build in a docker container as discussed at the end of [Editing Build Document](Editing Build Document).
 
 
 # Build via `texlab`
@@ -127,3 +129,7 @@ At this point, this task could be given a keybind:
 ```
 
 These tasks are not currently provided by this extension as it is difficult to create a robust solution which works in situations with multiple files and projects with extra `latexmk` settings or `(pdf/lua)latex` arguments altering the basename and location of the PDF output.
+
+## "dev"-container
+
+If the reader prefers using a docker container to build the document instead of installing a LaTeX distribution, there is a [template](https://github.com/lnay/zed-latex-devcontainer) demonstrating this (requires [docker](https://www.docker.com/), or [podman](https://podman.io/) with some alterations).
