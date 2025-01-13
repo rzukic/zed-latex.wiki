@@ -16,4 +16,4 @@ Installing this Zed extension will not install any LaTeX distribution, which is 
 
 The language intelligence is provided by [texlab](https://github.com/latex-lsp/texlab) which is automatically downloaded (and updated) if not found on PATH.
 Refer to the [texlab page](Texlab) to specify an existing executable instead.
-One could also build in a docker container as discussed at the end of [Editing Build Document].
+One could also build in a docker container as discussed at the end of [Build Document].
