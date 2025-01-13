@@ -9,7 +9,7 @@ Reminder from the Home page:
 > - https://miktex.org/
 > - https://tug.org/mactex/
 >
-> One could also build in a docker container as discussed at the end of [Build Document].
+> One could also build in a docker container as discussed at the end of [Build Document](#build-in-dev-container).
 
 
 # Build via `texlab`
