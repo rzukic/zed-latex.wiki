@@ -5,17 +5,21 @@ Backwards, or inverse, search is the opposite, where you click somewhere on the 
 
 ## Auto config
 
-If any of the following PDF viewer executables are found on PATH, then this extension will configure the `texlab` workspace settings to enable forward-search out of the box:
+If any of the following PDF viewer executables are found, then this extension will configure the `texlab` workspace settings to enable forward-search out of the box:
 - zathura
-- skim (only on MacOS, and the standard install location is searched instead of PATH)
+- [skim](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-MacOS)
 - sioyek
 - okular
+- evince
 - qpdfview
-> try `which PDFVIEWER` for one of the above options (apart from skim) in the Zed terminal to check that the location can be found before raising an issue
+
+Visit the corresponding wiki page, if present, for more specific guidance. The rest of this page will be more generic.
 
 In addition to auto configuring forward-search, this extension will also configure inverse-search out of the box for:
 - zathura
 - sioyek
+- evince
+- okular
 
 The others require adjusting settings within the PDF viewer, see the [inverse search section](#inverse-search) below.
 
@@ -69,7 +73,6 @@ For other PDF viewers, use the above as a model in conjunction with the relevant
 
 Some PDF viewers require you to adjust settings from within the GUI to enable inverse-search, whereas others can have these settings adjusted from the CLI arguments used to invoke them. In the latter case, the auto configs will set this up correctly without user input. Otherwise, for the following, the settings need adjusting: 
 - skim
-- okular
 - qpdfview
 
 The PDF viewer will work out which LaTeX file and line number corresponds to where you click, it just needs to be provided with a command to open that location in the text editor. In our case, that command is `zed "FILE":LINENO`. Find your PDF viewer in the [corresponding texlab wiki page](https://github.com/latex-lsp/texlab/wiki/Previewing) for more help.
