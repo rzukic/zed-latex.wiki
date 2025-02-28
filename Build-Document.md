@@ -27,6 +27,24 @@ In particular, setting "lsp.texlab.settings.texlab.forwardSearch" to `{}` will d
 ### Adjust autoconfig
 If you are happy with build-on-save but want to adjust the build command, you can adjust settings as specified in [the "configure the build command" section](#configure-the-build-command). If you want to keep build-on-save but stop the forward-search (preview) on each save you can set "lsp.texlab.settings.texlab.build.forwardSearchAfter" to `false`.
 
+Explicitly, having this in your Zed settings will remove build+preview on save:
+```jsonc
+{
+  // rest of your settings
+  "lsp": {
+    "texlab": {
+      "settings": {
+        "texlab":
+          "build":
+            "onSave": false
+          }
+        }
+      }
+    }
+  }
+}
+```
+
 ## Configure the build command
 
 To control the command to build the document (default is `latexmk`), you can change the Zed settings "lsp.texlab.settings.texlab.build.executable" and "lsp.texlab.settings.texlab.build.args".
