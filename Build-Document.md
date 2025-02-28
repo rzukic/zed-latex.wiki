@@ -24,8 +24,6 @@ Currently, in order to improve the out-of-the-box experience for most users, thi
 
 ### Disable autoconfig
 In particular, setting "lsp.texlab.settings.texlab.forwardSearch" to `{}` will disable this autoconfig; alternatively setting "lsp.texlab.settings.texlab.build.onSave" to `false` will have the same end-user effect.
-### Adjust autoconfig
-If you are happy with build-on-save but want to adjust the build command, you can adjust settings as specified in [the "configure the build command" section](#configure-the-build-command). If you want to keep build-on-save but stop the forward-search (preview) on each save you can set "lsp.texlab.settings.texlab.build.forwardSearchAfter" to `false`.
 
 Explicitly, having this in your Zed settings will remove build+preview on save:
 ```jsonc
@@ -44,6 +42,10 @@ Explicitly, having this in your Zed settings will remove build+preview on save:
   }
 }
 ```
+
+### Adjust autoconfig
+If you are happy with build-on-save but want to adjust the build command, you can adjust settings as specified in [the "configure the build command" section](#configure-the-build-command). If you want to keep build-on-save but stop the forward-search (preview) on each save you can set "lsp.texlab.settings.texlab.build.forwardSearchAfter" to `false`.
+
 
 ## Configure the build command
 
