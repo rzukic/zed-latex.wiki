@@ -1,0 +1,12 @@
+- [Home](https://github.com/rzukic/zed-latex/wiki)
+- [Build Document](https://github.com/rzukic/zed-latex/wiki/Build-Document)
+- [Preview](https://github.com/rzukic/zed-latex/wiki/Preview)
+  - [MacOS](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-MacOS)
+  - [Linux/GNOME](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8GNOME)
+  - [Linux/KDE](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8KDE)
+- [Texlab](https://github.com/rzukic/zed-latex/wiki/Texlab)
+- Miscellaneous features
+  - [Extra directories for LaTeX](https://github.com/rzukic/zed-latex/wiki/Extra-directories-for-LaTeX)
+  - [Outlines](https://github.com/rzukic/zed-latex/wiki/Outlines)
+  - [Syntax Highlighting](https://github.com/rzukic/zed-latex/wiki/Syntax-Highlighting)
+  - [Bracket Pairing](https://github.com/rzukic/zed-latex/wiki/Bracket-Pairing)
