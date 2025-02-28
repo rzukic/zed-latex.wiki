@@ -1,0 +1,19 @@
+The default document viewer packaged into desktop linux distributions using KDE is called okular.
+
+## Build and Preview on Save (forwards+inverse search incl.)
+When working correctly, Zed will automatically build (with `latexmk`) and forward-search (including opening the okular window the first time) on save unless any user [workspace settings](https://github.com/rzukic/zed-latex/wiki/Texlab#configuring-texlab) for `texlab` specify otherwise.
+
+- Just save to forwards-search, the window opens on its own the first time
+- `Shift+Click` to inverse-search
+
+> [!CAUTION]
+> On save, the position of the cursor is not communicated, so the forward-search location is only an estimate based on LSP communications.
+
+## Manual Build and Preview
+
+As with other PDF viewers, you can [disable build+preview on save](https://github.com/rzukic/zed-latex/wiki/Build-Document#disable-autoconfig).
+
+One could then in principle use [Zed tasks](https://zed.dev/docs/tasks) for forward search, and also give them keybindings. As a by-product, the forward search will be more accurate by using the actual position of the cursor in Zed. Such tasks are likely to be added to this extension soon.
+
+## Requirements
+The only requirement is `bash`.
