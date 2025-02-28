@@ -32,8 +32,8 @@ Explicitly, having this in your Zed settings will remove build+preview on save:
   "lsp": {
     "texlab": {
       "settings": {
-        "texlab":
-          "build":
+        "texlab": {
+          "build": {
             "onSave": false
           }
         }
