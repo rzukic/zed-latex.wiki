@@ -14,7 +14,7 @@ If you have another directory containing files relating to a part of the content
 If needing a sub-project to appear in multiple other projects, which cannot just be a personal `.sty` package, the author does not have a simple solution. One could also consider using [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
 ### ... for something else:
-The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files. TEXINPUTS could be set in a `latexmkrc` file to make `latexmk` build the document but in order for the other `texlab` features to behave better. For directories to be searched in all projects, you could set `TEXINPUTS` in the init script for your shell (e.g. .bashrc). Alternatively directories can be set in the Zed settings, at a workspace or global level, so they will be added to `TEXINPUTS`:
+The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files. TEXINPUTS could be set in a `latexmkrc` file to make `latexmk` build the document correctly but this will not fix other `texlab` features such as go-to-definition. For directories to be searched in all projects, you could set `TEXINPUTS` in the init script for your shell (e.g. .bashrc). Alternatively directories can be set in the Zed settings, at a workspace or global level, so they will be added to `TEXINPUTS`:
 ```jsonc
 {
   "lsp": {
