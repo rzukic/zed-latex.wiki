@@ -10,7 +10,7 @@ If any of the following PDF viewer executables are found, then this extension wi
 - [skim](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-MacOS)
 - sioyek
 - okular
-- evince
+- [evince](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8GNOME)
 - qpdfview
 
 Visit the corresponding wiki page, if present, for more specific guidance. The rest of this page will be more generic.
