@@ -1,4 +1,6 @@
 The default document viewer packaged into desktop linux distributions using KDE is called okular.
+> [!IMPORTANT]
+> If having issues with next section, [see issue guidance here](https://github.com/rzukic/zed-latex/wiki/Preview#preview-and-forwardsinverse-search).
 
 ## Build and Preview on Save (forwards+inverse search incl.)
 When working correctly, Zed will automatically build (with `latexmk`) and forward-search (including opening the okular window the first time) on save unless any user [workspace settings](https://github.com/rzukic/zed-latex/wiki/Texlab#configuring-texlab) for `texlab` specify otherwise.
