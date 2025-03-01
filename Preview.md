@@ -1,4 +1,4 @@
-# Preview and forwards/backwards search
+# Preview and forwards/inverse search
 
 Zed does not provide an internal PDF viewer, however external PDF viewers (supporting synctex) can be set up to allow jumping to locations to and from Zed using `texlab` (see [texlab](#texlab) to make sure that is set up). Forward search is when you place your cursor in Zed to a position in the LaTeX file and then jump to the corresponding position in the PDF and possibly highlight a more specific section.
 Backwards, or inverse, search is the opposite, where you click somewhere on the PDF (usually whilst also holding a modifier key, ctrl, alt, or shift) to then open Zed at the correct file and place the cursor in the corresponding position.
@@ -22,6 +22,11 @@ In addition to auto configuring forward-search, this extension will also configu
 - okular
 
 The others require adjusting settings within the PDF viewer, see the [inverse search section](#inverse-search) below.
+
+> [!NOTE]
+> If preview and forwards/inverse search does not work as expected with one of these PDF viewers, follow the instructions
+> in this [LaTeX project template](https://github.com/lnay/zed-latex-preview-diagnosis) to provide diagnosis information
+> to include in a [GitHub issue for zed-latex](https://github.com/rzukic/zed-latex/issues).
 
 ## Custom configuration
 
