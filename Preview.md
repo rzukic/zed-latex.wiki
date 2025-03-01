@@ -6,7 +6,7 @@ Backwards, or inverse, search is the opposite, where you click somewhere on the 
 > [!IMPORTANT]
 > If preview and forwards/inverse search does not work as expected with one of the PDF viewers in the next section, follow the instructions
 > in this [LaTeX project template](https://github.com/lnay/zed-latex-preview-diagnosis) to provide diagnosis information
-> to include in a [GitHub issue for zed-latex](https://github.com/rzukic/zed-latex/issues).
+> to include in a [GitHub issue for zed-latex](https://github.com/rzukic/zed-latex/issues/new).
 
 ## Auto config
 
