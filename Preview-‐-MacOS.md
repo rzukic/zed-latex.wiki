@@ -17,7 +17,7 @@ Skim will then highlight the location in the PDF corresponding to the current ed
 
 After being set up, this will allow you to `Shift+⌘+Click` in the Skim window to jump to the corresponding location in Zed.
 
-Go to Skim -> Preferences -> Sync -> PDF-TeX Sync support, then specify the custom command `open` with argument `zed://file"%urlfile":%line` (this should match the VSCode preset with ~~vscode~~ -> zed).
+Go to Skim -> Preferences -> Sync -> PDF-TeX Sync support, then specify the custom command `open` with argument `zed://file"%urlfile":%line` (this should match the VSCode preset with ~~vscode~~ -> zed). Or alternatively, provided you can start `zed` from the terminal, you can set the command to `zed` with arguments `'%file':%line`.
 
 > [!WARNING]
 > If specifying a [custom build command](https://github.com/rzukic/zed-latex/wiki/Build-Document#configure-the-build-command),
