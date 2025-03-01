@@ -1,5 +1,7 @@
 On MacOS, the recommended PDF viewer to use is [Skim](https://sourceforge.net/projects/skim-app/)
 which gives the best forwards+inverse search experience.
+> [!IMPORTANT]
+> If having issues with next section, [see issue guidance here](https://github.com/rzukic/zed-latex/wiki/Preview#preview-and-forwardsinverse-search).
 
 ## Build and Preview on Save (forwards+inverse search incl.)
 
