@@ -27,7 +27,7 @@ One could then in principle use [Zed tasks](https://zed.dev/docs/tasks) for forw
 Desktop Linux distributions using GNOME should already satisfy these requirements, otherwise check that the following are installed:
 
 - `python3` (including its standard library) and on PATH
-- The `dbus` python3 package (typically provided by a package named `python3-dbus`)
+- The `dbus` and `gi` python3 package (typically provided by packages named `python3-dbus` and `python3-gi`)
 - `evince` on PATH
 
 ## Dev notes
