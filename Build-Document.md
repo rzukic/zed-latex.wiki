@@ -18,7 +18,7 @@ With `texlab`, you adjust some settings to make the language server run a build 
 
 > In a workspace with multiple directories, adding a .texlabroot file next to the main LaTeX file will make the build command run in that same directory.
 
-## Autoconfig (v>=0.1.0)
+## Autoconfig
 
 Currently, in order to improve the out-of-the-box experience for most users, this extension specifies user settings when a suitable PDF viewer is found, to set up build-on-save and forward-search-on-save (and inverse search too when possible). This is however not done if it overrides any explicitly specified user settings.
 
@@ -119,6 +119,26 @@ Here is an example from this extension which you can adjust:
 
 Here is a reminder from earlier on this page:
 > If you have `latexmk` on path and just want to adjust something like the latex compiler (pdflatex/lualatex/...), output location, aux file location... you may want to consider adding a [latexmkrc](https://mg.readthedocs.io/latexmk.html#local-configuration-files) file next to your main LaTeX file to specify these things whilst not touching any Zed settings.
+
+## Build on keybind
+
+Another benefit of the tasks approach is one can define
+[custom keybindings for tasks](https://zed.dev/docs/tasks?highlight=tasks#custom-keybindings-for-tasks).
+Don't forget to disable build-on-save through `texlab` when doing this.
+
+For example, if you want to run the "latexmk" task provided by this extension when pressing F5 you can use the following:
+```jsonc
+// ~/.config/zed/keymap.json
+[
+// ...
+  {
+    "context": "Workspace",
+    "bindings": {
+      "f5": ["task::Spawn", { "task_name": "latexmk" }]
+    }
+  }
+]
+```
 
 ## Note on forwards search
 
