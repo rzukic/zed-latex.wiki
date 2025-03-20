@@ -8,9 +8,6 @@ When working correctly, Zed will automatically build (with `latexmk`) and forwar
 - Just save to forwards-search, the window opens on its own the first time
 - `ctrl+Click` to inverse-search
 
-> [!NOTE]
-> The forwards search (with the red highlighting box) does not function the very first time that the `evince` window is opened.
-> But should work fine from then on.
 
 https://github.com/user-attachments/assets/0ec9a711-165b-4292-923d-d3d45ab7e542
 
