@@ -122,7 +122,9 @@ Here is a reminder from earlier on this page:
 
 ## Build on keybind
 
-Another benefit of the tasks approach is one can define
+If you launch a task in Zed (such as one of the tasks mentioned above for building the LaTeX document), you can rerun the last task with `alt-t`. If you only use one task, then this could be used as the "build LaTeX document keybinding".
+
+Alternatively, a benefit of the tasks approach is that one can define
 [custom keybindings for tasks](https://zed.dev/docs/tasks?highlight=tasks#custom-keybindings-for-tasks).
 Don't forget to [disable build-on-save](https://github.com/rzukic/zed-latex/wiki/Build-Document#disable-autoconfig) through `texlab` when doing this.
 
