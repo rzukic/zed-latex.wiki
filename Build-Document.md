@@ -1,5 +1,5 @@
 There are currently two approaches to dealing with building your LaTeX document with this extension (other than running in external terminal):
-- via `texlab`
+- via `texlab` (which is configured automatically when a suitable PDF viewer is detected)
 - via Zed tasks
 
 Reminder from the Home page:
