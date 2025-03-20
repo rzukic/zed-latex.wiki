@@ -124,7 +124,7 @@ Here is a reminder from earlier on this page:
 
 Another benefit of the tasks approach is one can define
 [custom keybindings for tasks](https://zed.dev/docs/tasks?highlight=tasks#custom-keybindings-for-tasks).
-Don't forget to disable build-on-save through `texlab` when doing this.
+Don't forget to [disable build-on-save](https://github.com/rzukic/zed-latex/wiki/Build-Document#disable-autoconfig) through `texlab` when doing this.
 
 For example, if you want to run the "latexmk" task provided by this extension when pressing F5 you can use the following:
 ```jsonc
