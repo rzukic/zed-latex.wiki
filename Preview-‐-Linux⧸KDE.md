@@ -1,6 +1,6 @@
 The default document viewer packaged into desktop linux distributions using KDE is called okular.
 > [!WARNING]
-> This will not work with `okular` installed via flatpak, but this is unlikely if using a standard KDE distro.
+> This currently does not work with `okular` installed via flatpak, but this is unlikely if using a standard KDE distro.
 
 > [!IMPORTANT]
 > If having issues with next section, [see issue guidance here](https://github.com/rzukic/zed-latex/wiki/Preview#preview-and-forwardsinverse-search).
