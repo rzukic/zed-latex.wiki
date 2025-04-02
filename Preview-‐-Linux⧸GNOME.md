@@ -1,4 +1,8 @@
 The default document viewer packaged into desktop linux distributions using GNOME (such as Ubuntu and Fedora) is called `evince`.
+
+> [!WARNING]
+> This will not work with `evince` installed via flatpak.
+
 > [!IMPORTANT]
 > If having issues with next section, [see issue guidance here](https://github.com/rzukic/zed-latex/wiki/Preview#preview-and-forwardsinverse-search).
 
