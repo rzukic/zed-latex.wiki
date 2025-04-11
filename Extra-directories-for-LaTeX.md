@@ -20,8 +20,10 @@ The environment variable `TEXINPUTS` also provides extra locations for the LaTeX
   "lsp": {
     "texlab": {
       "binary": {
-        "TEXINPUTS": ".:/extra/path/1/:extra_relative/path2/:",
-        "BIBINPUTS": ".:extrabiblocation:"
+        "env": {
+          "TEXINPUTS": ".:/extra/path/1/:extra_relative/path2/:",
+          "BIBINPUTS": ".:extrabiblocation:"
+        }
       }
     }
   }
