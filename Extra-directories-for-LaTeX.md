@@ -14,19 +14,19 @@ If you have another directory containing files relating to a part of the content
 If needing a sub-project to appear in multiple other projects, which cannot just be a personal `.sty` package, the author does not have a simple solution. One could also consider using [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
 ### ... for something else:
-The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files. TEXINPUTS could be set in a `latexmkrc` file to make `latexmk` build the document correctly but this will not fix other `texlab` features such as go-to-definition. For directories to be searched in all projects, you could set `TEXINPUTS` in the init script for your shell (e.g. .bashrc). Alternatively directories can be set in the Zed settings, at a workspace or global level, so they will be added to `TEXINPUTS`:
+The environment variable `TEXINPUTS` also provides extra locations for the LaTeX compiler to find files (and similarly `BIBINPUTS` for bib files). `TEXINPUTS` could be set in a `latexmkrc` file to make `latexmk` build the document correctly but this will not fix other `texlab` features such as go-to-definition. For directories to be searched in all projects, you could set `TEXINPUTS` in the init script for your shell (e.g. .bashrc). Alternatively set environment variables for language servers in the zed settings.
 ```jsonc
 {
   "lsp": {
     "texlab": {
-      "initialization_options": {
-        // experimental: visit zed-latex wiki on github to check if setting location has moved
-        "extra_tex_inputs": [
-          "/extra/path/1/",
-          "/extra/path/2/",
-        ]
+      "binary": {
+        "TEXINPUTS": ".:/extra/path/1/:extra_relative/path2/:",
+        "BIBINPUTS": ".:extrabiblocation:"
       }
     }
   }
 }
 ```
+> [!WARNING]
+> The starting `.` is to make sure that the current directory is still checked for `.tex` files,
+> and the trailing `:` is to make sure that system packages are still found.
