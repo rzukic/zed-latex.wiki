@@ -4,6 +4,7 @@
   - [MacOS](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-MacOS)
   - [Linux/GNOME](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8GNOME)
   - [Linux/KDE](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8KDE)
+- [Formatting](https://github.com/rzukic/zed-latex/wiki/Formatting)
 - [Texlab](https://github.com/rzukic/zed-latex/wiki/Texlab)
 - Miscellaneous features
   - [Extra directories for LaTeX](https://github.com/rzukic/zed-latex/wiki/Extra-directories-for-LaTeX)
