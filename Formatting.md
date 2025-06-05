@@ -23,7 +23,7 @@ There are two options for using `latexindent` for formatting LaTeX files, either
       "formatter": {
         "external": {
           "command": "latexindent", // or choose specific path
-          "arguments": ["--modifylinebreaks] // control behaviour with flags
+          "arguments": ["--modifylinebreaks"] // control behaviour with flags
         }
       }
     }
