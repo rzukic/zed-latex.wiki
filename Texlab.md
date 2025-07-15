@@ -3,6 +3,8 @@ As of v0.0.7 of the extension, there should not be any need for the user to inst
 If `texlab` is already installed and on PATH, or its location is specified in Zed settings
 ("lsp.texlab.binary.path" and "lsp.texlab.binary.arguments"), then the corresponding executable is used instead (skipping the download).
 
+Network issues should be dealt with gracefully, including falling back to a previously automatically downloaded version of `texlab` if necessary.
+
 ## Is `texlab` running?
 
 The quickest way to notice if `texlab` is running is to see if snippets and command names are being suggested:
