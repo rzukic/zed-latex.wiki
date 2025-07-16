@@ -64,7 +64,7 @@ There are two options for using `latexindent` for formatting LaTeX files, either
 > Consider the previous method.
 
 
-## Formatting with prettier (pending https://github.com/zed-industries/zed/pull/28727)
+## Formatting with prettier
 
 Alternatively, Zed's inbuilt `prettier` can be used with a [LaTeX plugin](https://www.npmjs.com/package/prettier-plugin-latex) for formatting with the following setting:
 ```jsonc
