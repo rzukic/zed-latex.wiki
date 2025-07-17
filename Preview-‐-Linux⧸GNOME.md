@@ -17,6 +17,8 @@ https://github.com/user-attachments/assets/0ec9a711-165b-4292-923d-d3d45ab7e542
 
 > [!WARNING]
 > On save, the position of the cursor is not communicated, so the forward-search location is only an estimate based on LSP communications.
+> See [just below](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8GNOME#manual-build-and-preview) for more accurate forward-search
+> using keybinds.
 
 ## Manual Build and Preview
 
