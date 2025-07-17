@@ -16,7 +16,7 @@ Reminder from the Home page:
 
 With `texlab`, you adjust some settings to make the language server run a build with your specified command whenever a relevant file is saved in Zed. The main benefit of this approach is that it works well with previewing and forwards+inverse search (see Preview page). This is because `texlab` is quite reliable at locating the PDF output. The downside is that due to limitations in the Zed extension API and user configs, there is no way to send the custom "build" request to `texlab` on, say, a user keybind. This means that building via `texlab` can only be done on save which is achieved by setting "lsp.texlab.settings.texlab.build.onSave" to `true`. One downside of this is that `texlab` is not always able to determine the cursor location accurately when notified about the save, to the forward-search can be inacurate (related to Zed limitation mentioned above).
 
-> [!NOTE]
+> [!TIP]
 > In a workspace with multiple directories, adding a .texlabroot file next to the main LaTeX file will make the build command run in that same directory.
 
 ## Autoconfig
@@ -52,7 +52,7 @@ If you are happy with build-on-save but want to adjust the build command, you ca
 
 To control the command to build the document (default is `latexmk`), you can change the Zed settings "lsp.texlab.settings.texlab.build.executable" and "lsp.texlab.settings.texlab.build.args".
 
-> [!NOTE]
+> [!TIP]
 > If you have `latexmk` on path and just want to adjust something like the latex compiler (pdflatex/lualatex/...), output location, aux file location... you may want to consider adding a [latexmkrc](https://mg.readthedocs.io/latexmk.html#local-configuration-files) file next to your main LaTeX file to specify these things instead of touching any Zed settings.
 
 ### Tectonic example
