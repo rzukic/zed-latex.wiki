@@ -1,6 +1,6 @@
 The default document viewer packaged into desktop linux distributions using GNOME (such as Ubuntu and Fedora) is called `evince`.
 
-> [!WARNING]
+> [!CAUTION]
 > This will not work with `evince` installed via flatpak.
 
 > [!IMPORTANT]
@@ -15,7 +15,7 @@ When working correctly, Zed will automatically build (with `latexmk`) and forwar
 
 https://github.com/user-attachments/assets/0ec9a711-165b-4292-923d-d3d45ab7e542
 
-> [!CAUTION]
+> [!WARNING]
 > On save, the position of the cursor is not communicated, so the forward-search location is only an estimate based on LSP communications.
 
 ## Manual Build and Preview
