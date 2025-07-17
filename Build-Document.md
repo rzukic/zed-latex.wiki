@@ -144,35 +144,6 @@ For example, if you want to run the "latexmk" task provided by this extension wh
 ]
 ```
 
-## Note on forwards search
-
-Forwards search can also be set up via tasks instead of via `texlab`. The benefit here is the ability to add a keybind and also get more accurate forward search compared to on-save via `texlab`. Here is an example for skim (MacOS) which could be adjusted with the help of the "Preview" page:
-
-```jsonc
-  {
-    "label": "Forward Search",
-    // The following makes the assumption that the output PDF is in the same directory and has the same base name as the current file:
-    "command": "/Applications/Skim.app/Contents/SharedSupport/displayline -r -z -b $ZED_ROW $ZED_DIRNAME/$ZED_STEM.pdf",
-    // alternative with file name hardcoded:
-    // "command": "/Applications/Skim.app/Contents/SharedSupport/displayline -r -z -b $ZED_ROW $ZED_DIRNAME/filename.pdf",
-    "allow_concurrent_runs": false,
-    "reveal": "no",
-  },
-```
-At this point, this task could be given a keybind:
-```jsonc
-// ~/.config/zed/keymap.json
-// ...
-  {
-    "context": "Workspace",
-    "bindings": {
-      "shift shift": ["task::Spawn", { "task_name": "Forward Search" }]
-    }
-  }
-]
-```
-
-These tasks are not currently provided by this extension as it is difficult to create a robust solution which works in situations with multiple files and projects with extra `latexmk` settings or `(pdf/lua)latex` arguments altering the basename and location of the PDF output.
 
 # Build in "dev"-container
 
