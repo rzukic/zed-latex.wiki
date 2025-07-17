@@ -22,7 +22,9 @@ To make better use of the language intelligence, `texlab` can be configured thro
 [lsp settings](https://zed.dev/docs/configuring-languages#configuring-language-servers).
 These settings will include building on save, previewing, auto-indenting, linting,... and more fine-grained settings like adding extra environments
 to behave like math environments.
-Check other pages in this wiki for [document build](https://github.com/rzukic/zed-latex/wiki/Build-Document), [preview](https://github.com/rzukic/zed-latex/wiki/Preview), [formatting](https://github.com/rzukic/zed-latex/wiki/Formatting) for specific guidance in Zed, with and without `texlab`.
+> [!NOTE]
+> Check other pages in this wiki for [document build](https://github.com/rzukic/zed-latex/wiki/Build-Document), [preview](https://github.com/rzukic/zed-latex/wiki/Preview), [formatting](https://github.com/rzukic/zed-latex/wiki/Formatting) for specific guidance in Zed, with and without touching `texlab` settings.
+
 Note that for a setting "texlab.x" in the texlab wiki, you would add an item "lsp.texlab.settings.texlab.x" in the Zed settings file (see below for a more explicit example).
 
 Here is an example of such a configuration file enabling build on save in a case where the [autoconfig](https://github.com/rzukic/zed-latex/wiki/Build-Document#autoconfig) does not find a suitable previewer:
