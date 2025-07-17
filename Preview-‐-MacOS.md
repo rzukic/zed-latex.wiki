@@ -9,7 +9,9 @@ With Skim installed in its default location, Zed will automatically build (with 
 Skim will then highlight the location in the PDF corresponding to the current editing location.
 
 > [!WARNING]
-> On save, the position of the cursor is not communicated, so the forward-search location is only an estimate based on LSP communications.
+> On save, the position of the cursor is not communicated, so the forward-search (on save) location is only an estimate based on LSP communications.
+> See [below](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-MacOS#manual-build-and-preview) for more accurate forward-search
+> using keybinds.
 
 > [!NOTE]
 > The texlab wiki mentions the `-g` flag to stop refocusing the window. And another setting (Skim -> Preferences -> Sync -> Check for file changes) to stop reloads... revisit this.
@@ -21,7 +23,7 @@ After being set up, this will allow you to `Shift+⌘+Click` in the Skim window 
 
 Go to Skim -> Preferences -> Sync -> PDF-TeX Sync support, then specify the custom command `open` with argument `zed://file"%urlfile":%line` (this should match the VSCode preset with ~~vscode~~ -> zed). Or alternatively, provided you can start `zed` from the terminal, you can set the command to `zed` with arguments `'%file':%line`.
 
-> [!WARNING]
+> [!CAUTION]
 > If specifying a [custom build command](https://github.com/rzukic/zed-latex/wiki/Build-Document#configure-the-build-command),
 > synctex must be enabled in some way for forwards+inverse search to work.
 > Furthermore these instructions assume that the LaTeX compiler is run on the same computer and not [in a container](https://github.com/rzukic/zed-latex/wiki/Build-Document#build-in-dev-container).
