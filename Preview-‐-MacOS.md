@@ -8,7 +8,7 @@ which gives the best forwards+inverse search experience.
 With Skim installed in its default location, Zed will automatically build (with `latexmk`) and forward-search (including opening the Skim window the first time) on save unless any user `texlab` [workspace settings](https://github.com/rzukic/zed-latex/wiki/Texlab#configuring-texlab) specify otherwise.
 Skim will then highlight the location in the PDF corresponding to the current editing location.
 
-> [!CAUTION]
+> [!WARNING]
 > On save, the position of the cursor is not communicated, so the forward-search location is only an estimate based on LSP communications.
 
 > [!NOTE]
