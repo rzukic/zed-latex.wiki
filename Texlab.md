@@ -1,5 +1,5 @@
 The language intelligence for LaTeX is all outsourced to [texlab](https://github.com/latex-lsp/texlab).
-As of v0.0.7 of the extension, there should not be any need for the user to install `texlab`, as it should be installed automatically.
+There should not be any need for the user to install `texlab`, as it will be installed automatically if not found.
 If `texlab` is already installed and on PATH, or its location is specified in Zed settings
 ("lsp.texlab.binary.path" and "lsp.texlab.binary.arguments"), then the corresponding executable is used instead (skipping the download).
 
