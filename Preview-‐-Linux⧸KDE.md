@@ -1,5 +1,5 @@
 The default document viewer packaged into desktop linux distributions using KDE is called okular.
-> [!WARNING]
+> [!CAUTION]
 > This currently does not work with `okular` installed via flatpak, but this is unlikely if using a standard KDE distro.
 
 > [!IMPORTANT]
@@ -11,7 +11,7 @@ When working correctly, Zed will automatically build (with `latexmk`) and forwar
 - Just save to forwards-search, the window opens on its own the first time
 - `Shift+Click` to inverse-search
 
-> [!CAUTION]
+> [!WARNING]
 > On save, the position of the cursor is not communicated, so the forward-search location is only an estimate based on LSP communications.
 
 ## Manual Build and Preview
