@@ -87,9 +87,9 @@ To control the command to build the document (default is `latexmk`), you can cha
 
 ## Build logs
 
-When diagnosing build errors and warnings, the diagnostics in the editor (relayed by the language server) are a convenient first help. But for certain failures where the diagnostics are not helpful, you can find the output from the build command by searching "debug: open language server logs" and choosing "texlab" in the dropdown. A current downside is that Zed does to autoscroll to the bottom with these log files, making it harder to keep track of ongoing builds.
+When diagnosing build errors and warnings, the diagnostics in the editor (relayed by the language server) are a convenient first help. But for certain failures where the diagnostics are not helpful, you can find the output from the build command by opening the language server logs as shown here:
 
-https://github.com/user-attachments/assets/2d0e1ae0-b544-46ca-a390-8cbbfde04e02
+https://github.com/user-attachments/assets/d0aef195-6e99-4f8c-82e5-b0cd0e98ef0f
 
 Alternatively you can also view the `.log` file for the build (likely in the same directory), or `tail -f FILE.log` in the terminal.
 
