@@ -11,3 +11,5 @@
   - [Outlines](https://github.com/rzukic/zed-latex/wiki/Outlines)
   - [Syntax Highlighting](https://github.com/rzukic/zed-latex/wiki/Syntax-Highlighting)
   - [Bracket Pairing](https://github.com/rzukic/zed-latex/wiki/Bracket-Pairing)
+- Coming from:
+  - [Overleaf](https://github.com/rzukic/zed-latex/wiki/Coming-from-Overleaf)
