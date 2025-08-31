@@ -63,6 +63,24 @@ There are two options for using `latexindent` for formatting LaTeX files, either
 > Via texlab, there is no way to specify a path for the `latexindent` executable to used, it must be on PATH.
 > Consider the previous method.
 
+## Formatting with tex-fmt
+
+As an alternative, [tex-fmt](https://github.com/WGUNDERWOOD/tex-fmt) can be used with the following Zed settings:
+```jsonc
+{
+  "languages": {
+    "LaTeX": {
+      "formatter": {
+        "external": {
+          "command": "tex-fmt",
+          "arguments": ["--stdin"]
+        }
+      }
+    }
+  }
+}
+```
+
 
 ## Formatting with prettier
 
