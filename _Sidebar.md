@@ -13,3 +13,4 @@
   - [Bracket Pairing](https://github.com/rzukic/zed-latex/wiki/Bracket-Pairing)
 - Coming from:
   - [Overleaf](https://github.com/rzukic/zed-latex/wiki/Coming-from-Overleaf)
+  - [VSCode](https://github.com/rzukic/zed-latex/wiki/Coming-from-VSCode---LaTeX-workshop)
