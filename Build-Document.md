@@ -91,7 +91,21 @@ When diagnosing build errors and warnings, the diagnostics in the editor (relaye
 
 https://github.com/user-attachments/assets/d0aef195-6e99-4f8c-82e5-b0cd0e98ef0f
 
-Alternatively you can also view the `.log` file for the build (likely in the same directory), or `tail -f FILE.log` in the terminal.
+> [!TIP]
+> The output logs can be hard to follow and fish out actual errors and warnings, especially with the multiple compiler passes.
+> There are tricks to trim the output of `latexmk`, for example using `texlogfilter` (available in texlive), you could
+> add the following to your `latexmkrc`:
+> ```perl
+> $silent = 1; # hides output from individual compiler passes
+> END { # only filter through log file at the end
+>     local $?;
+>     if (-s "$log_name") {
+>         Run_subst("texlogfilter $log_name | ansi2txt")
+>         # needs ansi2txt utility to remove colouring not displayed correctly in LSP log window in Zed
+>     }
+> }
+> ```
+
 
 # Build via Zed tasks
 
