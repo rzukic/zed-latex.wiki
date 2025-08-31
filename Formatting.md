@@ -65,14 +65,14 @@ There are two options for using `latexindent` for formatting LaTeX files, either
 
 ## Formatting with tex-fmt
 
-As an alternative, [tex-fmt](https://github.com/WGUNDERWOOD/tex-fmt) can be used with the following Zed settings:
+As an alternative, [tex-fmt](https://github.com/WGUNDERWOOD/tex-fmt) can be used (not in texlive, install separately) with the following Zed settings:
 ```jsonc
 {
   "languages": {
     "LaTeX": {
       "formatter": {
         "external": {
-          "command": "tex-fmt",
+          "command": "tex-fmt", // may need to specify full path
           "arguments": ["--stdin"]
         }
       }
