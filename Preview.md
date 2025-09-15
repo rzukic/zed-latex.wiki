@@ -12,11 +12,12 @@ Backwards, or inverse, search is the opposite, where you click somewhere on the 
 
 If any of the following PDF viewer executables are found, then this extension will configure the `texlab` workspace settings to enable forward-search out of the box:
 - zathura
-- [skim](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-MacOS)
+- [skim](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-MacOS) (MacOS)
 - sioyek
 - [okular](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8KDE)
 - [evince](https://github.com/rzukic/zed-latex/wiki/Preview-%E2%80%90-Linux%E2%A7%B8GNOME)
 - qpdfview
+- ~~SumatraPDF~~ (Windows - later tbc)
 
 Visit the corresponding wiki page, if present, for more specific guidance. The rest of this page will be more generic.
 
