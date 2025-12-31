@@ -1,6 +1,6 @@
 There are currently two approaches to dealing with building your LaTeX document with this extension (other than running in external terminal):
 - via `texlab` (which is configured automatically when a suitable PDF viewer is detected)
-- via Zed tasks
+- via Zed tasks (featuring example for TeXSuite-style magic !TEX comments)
 
 Reminder from the Home page:
 > Installing this Zed extension will not install any LaTeX distribution, which is necessary for building LaTeX
@@ -155,6 +155,45 @@ For example, if you want to run the "latexmk" task provided by this extension wh
       "f5": ["task::Spawn", { "task_name": "latexmk" }]
     }
   }
+]
+```
+
+## TeXSuite-style magic comments example
+
+Texlab does a good job in detecting the file dependencies already and should run the build on the correct root file if it is in the workspace ([check texlab project detection](https://github.com/latex-lsp/texlab/wiki/Project-Detection)) however the following provides an alternative Zed task which should respect the magic comments of the form `% !TEX root = ...`, `% !TEX program = ...`, `% !TEX program = ...`.
+
+> [!WARNING]
+> This requires [sed](https://www.gnu.org/software/sed/manual/sed.html) and is specific to Linux/Mac
+
+Create a script "texsuite-build-task.sh" with the following content:
+
+```sh
+#!/bin/sh
+rootfile=$ZED_FILE
+cd $ZED_DIRNAME
+
+commentroot=`sed -n -e 's/^% !TEX root\s*=\s*\(.*\)/\1/p; t quit; b; :quit; q1' $ZED_FILE` || rootfile=$commentroot
+engine=pdflatex
+commentengine=`sed -n -e 's/^% !TEX program\s*=\s*\(.*\)/\1/p; t quit; b; :quit; q1' $rootfile` || engine=$commentengine
+bibengine=biber
+commentbib=`sed -n -e 's/^% !BIB program\s*=\s*\(.*\)/\1/p; t quit; b; :quit; q1' $rootfile` || bibengine=$commentbib
+
+$engine $rootfile
+$bibengine `basename $rootfile .tex`
+$engine $rootfile
+$engine $rootfile
+```
+
+Then this can be used within a task:
+
+```jsonc
+// tasks.json
+[
+  // ..
+  {
+    "label": "TeXSuite Build",
+    "command": "sh /path/to/texsuite-build.sh"
+  },
 ]
 ```
 
