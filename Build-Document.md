@@ -158,14 +158,14 @@ For example, if you want to run the "latexmk" task provided by this extension wh
 ]
 ```
 
-## TeXSuite-style magic comments example
+## TeXShop-style magic comments example
 
 Texlab does a good job in detecting the file dependencies already and should run the build on the correct root file if it is in the workspace ([check texlab project detection](https://github.com/latex-lsp/texlab/wiki/Project-Detection)) however the following provides an alternative Zed task which should respect the magic comments of the form `% !TEX root = ...`, `% !TEX program = ...`, `% !TEX program = ...`.
 
 > [!WARNING]
 > This requires [sed](https://www.gnu.org/software/sed/manual/sed.html) and is specific to Linux/Mac
 
-Create a script "texsuite-build-task.sh" with the following content:
+Create a script "texshop-build-task.sh" with the following content:
 
 ```sh
 #!/bin/sh
@@ -192,7 +192,7 @@ Then this can be used within a task:
   // ..
   {
     "label": "TeXSuite Build",
-    "command": "sh /path/to/texsuite-build-task.sh"
+    "command": "sh /path/to/texshop-build-task.sh"
   },
 ]
 ```
