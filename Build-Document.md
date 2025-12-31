@@ -192,7 +192,7 @@ Then this can be used within a task:
   // ..
   {
     "label": "TeXSuite Build",
-    "command": "sh /path/to/texsuite-build.sh"
+    "command": "sh /path/to/texsuite-build-task.sh"
   },
 ]
 ```
